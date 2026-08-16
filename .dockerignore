@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.railway
+.env
+.env.*
+data
+*.log
+.DS_Store
+Thumbs.db
+README.md
+LICENSE
+railway.toml
